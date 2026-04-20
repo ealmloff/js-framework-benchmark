@@ -1,0 +1,3 @@
+[build]
+public_url = "/frameworks/keyed/sledgehammer-bindgen/bundled-dist/"
+dist = "bundled-dist"

@@ -1,0 +1,22 @@
+{
+  "name": "js-framework-benchmark-keyed-sledgehammer-bindgen",
+  "version": "1.0.0",
+  "description": "Benchmark for sledgehammer_bindgen",
+  "license": "ISC",
+  "js-framework-benchmark": {
+    "frameworkVersion": "0.6.0",
+    "frameworkHomeURL": "https://github.com/ealmloff/sledgehammer_bindgen",
+    "customURL": "/bundled-dist",
+    "issues": [],
+    "language": "Rust"
+  },
+  "scripts": {
+    "build-prod": "echo This is a no-op. && echo Due to heavy dependencies, the generated javascript is already provided. && echo If you really want to rebuild from source use: && echo npm run build-prod-force",
+    "build-prod-force": "rustup target add wasm32-unknown-unknown && trunk build --release"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krausest/js-framework-benchmark.git"
+  },
+  "devDependencies": {}
+}
